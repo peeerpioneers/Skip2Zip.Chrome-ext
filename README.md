@@ -13,6 +13,7 @@ Autofills empty **City**, **State**, and **Country** fields when you type a 5-di
 2. Open `chrome://extensions` in Chrome (or `edge://extensions` in Edge).
 3. Turn **Developer mode** ON (top right).
 4. Click **Load unpacked** and select the folder containing `manifest.json`.
+5. skip2zip.mp4
 
 ## Known Limitations
 - Built for standard HTML and React/Vue text inputs.
