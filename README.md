@@ -1,0 +1,1 @@
+# Skip2Zip.Chrome-ext
