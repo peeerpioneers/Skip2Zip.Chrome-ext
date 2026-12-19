@@ -20,6 +20,10 @@ Autofills empty **City**, **State**, and **Country** fields when you type a 5-di
 - Complex portals with custom searchable State dropdowns (e.g., Workday) may require manual selection.
 - Never overwrites fields that already have a value.
 
+
+https://github.com/user-attachments/assets/bbfd3bbc-719c-437a-bc00-71bc56189d2e
+
+
 ## Privacy & Removal
 - No telemetry, accounts, or keystroke logging.
 - Only sends the 5-digit ZIP code to `api.zippopotam.us` when not already cached or in `LOCAL_ZIPS`.
